@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    color:aliceblue;
+    background-color:black;
+}
+.btn{
+    background-color: aqua;
+    color: black;
+    padding: 10px;
+    border-color: black;
+    border-radius: 20px;
+    
+}
